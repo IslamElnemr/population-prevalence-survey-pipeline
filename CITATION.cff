@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Community Prevalence Survey with Paired-Eye Data: Analysis Pipeline (R)"
+abstract: "Reproducible R pipeline for a cross-sectional prevalence survey with paired eye-level data: exact Clopper-Pearson prevalence, Cochran-Armitage age trend, GEE for clustered eyes, inter-eye ICC, Firth penalised logistic regression and awareness analysis."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/population-prevalence-survey-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "prevalence survey"
+  - "cross-sectional study"
+  - "generalized estimating equations"
+  - "clustered data"
+  - "Firth regression"
+  - "Clopper-Pearson"
+  - "ophthalmology"
+  - "glaucoma"
