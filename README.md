@@ -1,5 +1,7 @@
 # Community Prevalence Survey with Paired-Eye Data: Analysis Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097501.svg)](https://doi.org/10.5281/zenodo.25097501)
+
 A reproducible R workflow for a **cross-sectional community prevalence survey** (`n = 430` adults aged 40 years or older) with participant-level questionnaire data and **paired eye-level measurements**. It is demonstrated on glaucoma prevalence, risk factors and awareness.
 
 > **Data notice:** Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.
